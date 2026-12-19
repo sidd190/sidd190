@@ -2,6 +2,9 @@
 
 **I build tools that show their work.** Sedim generates features you can read and edit. I also work on open-source security tools and co-founded a campus FOSS club in Delhi.
 
+Worth a visit to know more about me -> [Portfolio](https://sedim.vercel.app)
+
+
 ## 01 / Things I’ve built
 
 **[Sedim](https://github.com/Sedimie/Sedim)** · Developer tooling  
